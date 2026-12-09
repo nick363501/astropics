@@ -122,7 +122,10 @@ def main() -> None:
     for src in sources:
         entry = by_source.get(src.name)
         if entry and not rebuild:
-            continue
+            files_present = ((PHOTOS / entry["file"]).exists()
+                             and (THUMBS / entry["file"]).exists())
+            if files_present:
+                continue
 
         if entry:
             filename = entry["file"]
