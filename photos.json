@@ -205,5 +205,158 @@
     "added": "2026-12-09",
     "width": 1064,
     "height": 1600
+  },
+  {
+    "source": "Andromeda_Galaxy.jpg",
+    "file": "andromeda-galaxy.jpg",
+    "title": "Andromeda Galaxy",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1175
+  },
+  {
+    "source": "Bubble_Nebula.jpg",
+    "file": "bubble-nebula.jpg",
+    "title": "Bubble Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1213
+  },
+  {
+    "source": "Cave_Nebula.jpg",
+    "file": "cave-nebula.jpg",
+    "title": "Cave Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1250
+  },
+  {
+    "source": "Cocoon_Nebula.jpg",
+    "file": "cocoon-nebula.jpg",
+    "title": "Cocoon Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1392,
+    "height": 1216
+  },
+  {
+    "source": "Crescent_Nebula.jpg",
+    "file": "crescent-nebula.jpg",
+    "title": "Crescent Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1261
+  },
+  {
+    "source": "Dumbell_Nebula.jpg",
+    "file": "dumbell-nebula.jpg",
+    "title": "Dumbell Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1202,
+    "height": 1168
+  },
+  {
+    "source": "Eastern_Veil_Nebula.jpg",
+    "file": "eastern-veil-nebula.jpg",
+    "title": "Eastern Veil Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1121
+  },
+  {
+    "source": "Flaming_Star_Nebula.jpg",
+    "file": "flaming-star-nebula.jpg",
+    "title": "Flaming Star Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1548
+  },
+  {
+    "source": "Ghost_of_Cassiopeia_Nebula.jpg",
+    "file": "ghost-of-cassiopeia-nebula.jpg",
+    "title": "Ghost Of Cassiopeia Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1363
+  },
+  {
+    "source": "Heart_and_Soul_Nebula.jpg",
+    "file": "heart-and-soul-nebula.jpg",
+    "title": "Heart And Soul Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 893
+  },
+  {
+    "source": "Pacman_Nebula.jpg",
+    "file": "pacman-nebula.jpg",
+    "title": "Pacman Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1398
+  },
+  {
+    "source": "Pinwheel_Galaxy.jpg",
+    "file": "pinwheel-galaxy.jpg",
+    "title": "Pinwheel Galaxy",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1264
+  },
+  {
+    "source": "Ring_Nebula.jpg",
+    "file": "ring-nebula.jpg",
+    "title": "Ring Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1337,
+    "height": 1195
+  },
+  {
+    "source": "Triangulum_Galaxy.jpg",
+    "file": "triangulum-galaxy.jpg",
+    "title": "Triangulum Galaxy",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1309,
+    "height": 1600
+  },
+  {
+    "source": "Veil_Nebula.jpg",
+    "file": "veil-nebula.jpg",
+    "title": "Veil Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1198
+  },
+  {
+    "source": "Whirlpool_Galaxy.jpg",
+    "file": "whirlpool-galaxy.jpg",
+    "title": "Whirlpool Galaxy",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1296,
+    "height": 1192
+  },
+  {
+    "source": "Wizard_Nebula.jpg",
+    "file": "wizard-nebula.jpg",
+    "title": "Wizard Nebula",
+    "description": "",
+    "added": "2026-12-09",
+    "width": 1600,
+    "height": 1292
   }
 ]
